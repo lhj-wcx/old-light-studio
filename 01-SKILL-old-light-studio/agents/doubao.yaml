@@ -1,0 +1,7 @@
+interface:
+  display_name: "旧光相馆"
+  short_description: "怀旧短视频全链路：事件句标题、故事版、五镜分镜、提示词、剪辑调色与发布复盘"
+  default_prompt: "使用 $old-light-studio 把「腌菜」这个母题做成一条五镜分镜，再往下做到成片"
+
+policy:
+  allow_implicit_invocation: true

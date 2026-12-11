@@ -1,0 +1,7 @@
+interface:
+  display_name: "旧光相馆生产"
+  short_description: "中国乡村怀旧短视频（南北皆可）的选题、出图、剪辑与复盘流水线"
+  default_prompt: "使用 $old-light-photo-studio 帮我生产一条怀旧短视频"
+
+policy:
+  allow_implicit_invocation: true
